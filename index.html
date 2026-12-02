@@ -6,16 +6,49 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" href="style.css" />
         <link rel="stylesheet" href="fubuki.css" />
-
+        <script src="./app.js"></script>
     </head>
     <body>
         <div class="svg-container">
 
             <svg 
                 id="fubuki"
-                viewbox='-150 0 200 200'
+                role="img"
+                aria-label="Shirakami Fubuki"
+                viewBox="-1 0 143 206"
                 xmlns="http://www.w3.org/2000/svg">
-                <g>
+                <defs>
+                    <symbol id="wallpaper-eraser" viewBox="-27 -18 54 36">
+                        <g transform="rotate(-18)">
+                            <rect class="eraser-rubber" x="-23" y="-10" width="46" height="20" rx="4" />
+                            <path class="eraser-sleeve" d="M-9 -10 H9 V10 H-9 Z" />
+                            <path class="eraser-seam" d="M-19 5 H-9 M9 5 H19" />
+                        </g>
+                    </symbol>
+                    <mask id="portrait-paint" maskUnits="userSpaceOnUse" x="-1" y="0" width="143" height="206">
+                        <path pathLength="1" stroke-width="50" data-start="1280" data-duration="1410"
+                            d="M-17 49 C2 41 20 34 37 25 S67 1 91 7 S120 24 133 50" />
+                        <path pathLength="1" stroke-width="43" data-start="1660" data-duration="1380"
+                            d="M31 21 C36 44 32 73 49 82 S76 84 86 65 S105 40 119 64 Q125 73 119 85" />
+                        <path pathLength="1" stroke-width="34" data-start="1920" data-duration="1210"
+                            d="M54 16 C55 35 61 50 66 62 Q74 44 92 27" />
+                        <path pathLength="1" stroke-width="45" data-start="2040" data-duration="1240"
+                            d="M101 73 C98 89 85 107 70 108 S52 101 40 86" />
+                        <path pathLength="1" stroke-width="34" data-start="2240" data-duration="1350"
+                            d="M20 47 C30 75 24 101 31 122 S45 151 62 163" />
+                        <path pathLength="1" stroke-width="36" data-start="2450" data-duration="1280"
+                            d="M109 68 C109 88 103 114 92 135 S79 151 69 163" />
+                        <path pathLength="1" stroke-width="59" data-start="2620" data-duration="1390"
+                            d="M107 82 Q133 88 140 103 C121 105 103 115 109 127 S132 151 136 177 L147 213" />
+                        <path pathLength="1" stroke-width="50" data-start="3020" data-duration="1470"
+                            d="M96 119 C78 134 59 140 50 154 S36 179 26 205 L22 218" />
+                        <path pathLength="1" stroke-width="92" data-start="3210" data-duration="1490"
+                            d="M129 142 C117 162 100 172 90 191 S83 216 104 224" />
+                        <path class="erase-stroke" pathLength="1" stroke-width="57" data-start="9160" data-duration="3420"
+                            d="M145 5 C113 -3 62 6 15 17 C40 28 102 24 136 42 C114 58 57 52 11 65 C38 83 100 73 134 92 C111 109 61 104 21 117 C49 132 104 121 136 142 C111 158 56 153 22 168 C45 181 116 173 143 191 C111 212 54 202 11 214" />
+                    </mask>
+                </defs>
+                <g class="portrait-artwork portrait-vector">
                     <path class="st0" d="M90.9,205.7h-7c-0.3-0.7,0.4-1.1,0.6-1.6c0.2-0.3,0.4-0.6,0.6-0.9c0-0.1,0.1-0.2,0.1-0.2
                         c0.3-0.4,0.6-0.8,0.9-1.3s0.6-1,0.9-1.5c0.3-0.2,0.5-0.5,0.6-0.9c0.1-0.2,0.2-0.3,0.3-0.5c0.2-0.2,0.4-0.5,0.5-0.8
                         c0.2-0.2,0.4-0.4,0.5-0.6c0.2-0.2,0.3-0.4,0.4-0.7c1.1-1.8,2.3-3.4,3.4-5.1c0.7-1.1,1.3-2.2,2.1-3.2c0.2-0.3,0.5-0.6,0.7-0.9
@@ -7862,14 +7895,50 @@
                     <path class="st3021" d="M82.5,64.6c0.7,0.9,0.6,1.3-0.4,1.7v-0.1c0.1-0.5,0.2-1.1-0.4-1.4c0-0.1,0-0.1,0-0.2H82.5z"/>
                     <path class="st3022" d="M81.6,64.8c1,0.1,1.1,0.5,0.4,1.4c-0.1,0-0.1,0-0.2,0C81.6,65.8,81.1,65.4,81.6,64.8z"/>
                 </g>
-
+                <g class="portrait-sketch" aria-hidden="true">
+                    <path pathLength="1" stroke-width="0.65" data-start="260" data-duration="990"
+                        d="M32 23 C36 15 44 13 51 18 C43 17 37 13 34 9 Q30 4 31 0 M83 0 C101 0 118 12 124 26 C129 37 130 47 121 57" />
+                    <path pathLength="1" stroke-width="0.75" data-start="380" data-duration="1000"
+                        d="M46 19 C34 23 18 27 1 25 C6 36 14 46 24 51 C24 42 29 31 36 26" />
+                    <path pathLength="1" stroke-width="0.64" data-start="500" data-duration="1170"
+                        d="M43 22 C44 39 38 61 46 74 Q52 82 62 81 C55 63 65 49 58 31 M54 18 C72 24 75 42 80 56 Q82 62 87 69 M65 18 C87 24 97 55 95 73" />
+                    <path pathLength="1" stroke-width="0.67" data-start="650" data-duration="1080"
+                        d="M41 82 C46 87 48 100 57 102 C66 106 76 107 84 101 Q89 98 92 90 M102 70 C111 69 111 80 104 84" />
+                    <path pathLength="1" stroke-width="0.8" data-start="860" data-duration="665"
+                        d="M44 81 C47 73 55 72 59 77 M47 77 Q49 75 53 74 M50 78 C48 84 55 87 58 82" />
+                    <path pathLength="1" stroke-width="0.8" data-start="990" data-duration="695"
+                        d="M70 69 C74 61 83 59 89 62 M74 65 Q79 63 85 62 M77 65 C72 72 81 77 86 72" />
+                    <path pathLength="1" stroke-width="0.55" data-start="1190" data-duration="435"
+                        d="M64 82 Q63 80 65 79 M68 95 C73 96 77 94 79 91" />
+                    <path pathLength="1" stroke-width="0.65" data-start="1050" data-duration="1340"
+                        d="M30 29 C20 55 28 88 27 108 Q26 116 24 122 M32 72 C33 99 36 115 47 135 M37 82 C36 102 43 118 53 129" />
+                    <path pathLength="1" stroke-width="0.65" data-start="1160" data-duration="1410"
+                        d="M103 58 C103 71 101 83 98 99 C96 116 94 130 83 140 M102 72 Q98 74 102 80 Q96 82 100 88 Q94 90 98 96 Q92 99 96 104" />
+                    <path pathLength="1" stroke-width="0.78" data-start="1350" data-duration="1140"
+                        d="M104 83 Q124 89 138 98 L127 119 Q114 114 101 105 M91 131 Q111 108 128 127 L139 179 L141 206" />
+                    <path pathLength="1" stroke-width="0.71" data-start="1510" data-duration="1270"
+                        d="M80 148 C76 142 66 138 57 134 Q51 140 53 146 L41 157 Q37 150 34 148 C29 161 23 181 19 206 M58 140 C60 145 69 153 81 158 L89 147 Q98 137 107 137" />
+                    <path pathLength="1" stroke-width="0.54" data-start="1690" data-duration="1170"
+                        d="M54 145 Q48 173 43 205 M61 146 Q58 172 55 204 M119 133 C122 149 120 165 115 173 M110 150 Q107 174 100 191" />
+                </g>
+                <g class="drawing-eraser" aria-hidden="true">
+                    <use href="#wallpaper-eraser" x="-29" y="-19.33" width="58" height="38.66" />
+                </g>
             </svg>
 
             <svg 
                 id="fubuki-text" 
+                aria-hidden="true"
                 xmlns="http://www.w3.org/2000/svg"
-                viewBox="100 -200 500 500" >
-                <g>
+                viewBox="-3 35 442 95">
+                <defs>
+                    <mask id="lettering-erase" maskUnits="userSpaceOnUse" x="-3" y="35" width="442" height="95">
+                        <rect x="-3" y="35" width="442" height="95" fill="white" />
+                        <path class="erase-stroke" pathLength="1" stroke-width="76" data-start="7480" data-duration="1480"
+                            d="M-14 53 C75 53 137 62 218 57 S361 53 433 59 Q457 76 434 103 C367 110 298 101 229 105 S81 100 -15 111" />
+                    </mask>
+                </defs>
+                <g class="lettering-artwork">
                     <path d="M32.4,56.5c10.8,0.3,21.2,0,31.5-0.4c2.5-0.1,3.4,0.4,3.4,3.2c-0.1,21.4-0.1,42.8,0,64.2c0,2.3-0.6,3.4-3,3
                         c-1.1-0.1-2.2,0-3.3,0c-4.2,0-4.2,0-4.5-4.1c-0.1-1.2-0.4-1.5-1.6-1.5c-14.1,0-28.3,0.1-42.4,0c-1.9,0-1.9,1.1-1.7,2.3
                         c0.4,2.8-0.8,3.5-3.4,3.5c-7.4-0.1-7.4,0-7.3-7.5C0.3,99.2,0.4,79.3,0,59.3c-0.1-2.7,0.7-3.4,3.4-3.3c5.3,0.3,10.6,0.2,15.8,0.3
@@ -7905,11 +7974,11 @@
                     <path class="inner-box" d="M33.7,65.9c6.8,0,13.5,0.1,20.3-0.1c2.2-0.1,2.6,0.6,2.5,2.7c-0.2,4.4-0.1,8.8,0,13.1c0,1.4-0.4,1.8-1.8,1.8
                         c-14-0.1-28.1-0.1-42.1,0c-1.5,0-1.9-0.4-1.8-1.8c0.1-4.5,0.1-9,0-13.4c-0.1-1.9,0.5-2.4,2.3-2.3C20,66,26.8,65.9,33.7,65.9z"/>
                 </g>
+                <g class="drawing-eraser" aria-hidden="true">
+                    <use href="#wallpaper-eraser" x="-42" y="-28" width="84" height="56" />
+                </g>
             </svg>
 
         </div>
-        <script src="./anime.min.js"></script>
-        <script src="./app.js"></script>
-        <style type="text/css"></style>
     </body>
 </html>
